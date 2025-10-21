@@ -1,0 +1,15 @@
+# Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
+_commit: v4.4.0
+_src_path: https://github.com/jupyterlab/extension-template
+author_email: dannluciano@gmail.com
+author_name: Dann Luciano
+has_binder: false
+has_settings: true
+kind: frontend
+labextension_name: jupyterlite-sync
+project_short_description: A Jupyter Lite extension for syncronization of Virtual
+    File System.
+python_name: jupyterlite_sync
+repository: https://github.com/dannluciano/jupyterlite_sync.git
+test: true
+
